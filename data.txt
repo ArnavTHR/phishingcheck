@@ -1,0 +1,7 @@
+1. LegitPhish 2025 : https://doi.org/10.1016/j.dib.2025.111972
+
+2. Ebbu2017 Phishing Dataset 2017 : https://doi.org/10.1016/j.eswa.2018.09.029
+
+3. Dataset of suspicious phishing URL detection 2024 : https://doi.org/10.17632/6tm2d6sz7p.1 
+
+4. Phishing Dataset for Machine Learning: Feature Evaluation 2018 : DOI:10.17632/h3cgnj8hft.1
